@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101523">
+  <title>Christmas in Lanzarote</title>
+  <meta name="description" content="A personal Christmas postcard from Lanzarote, from Yaiza’s miniature nativity to midnight fireworks.">
+  <link rel="icon" href="personal/portrait.webp" type="image/webp">
+  <link rel="stylesheet" href="film/film.css">
+  <link rel="stylesheet" href="personal/personal.css?v=9">
+  <script src="film/postcard-scenes.js" defer></script>
+  <script src="film/fireworks.js" defer></script>
+  <script src="film/sky-outro.js" defer></script>
+  <script src="film/player.js?v=6" defer></script>
+  <script src="personal/paper-flap.js?v=8" defer></script>
+  <script src="personal/cover.js?v=7" defer></script>
+</head>
+<body>
+  <main class="screening personal">
+    <h1 class="visually-hidden">Christmas in Lanzarote</h1>
+    <section class="postcard-cover" aria-label="Postcard cover">
+      <div class="postcard-cover__stage">
+        <div class="envelope">
+          <div class="envelope__back" aria-hidden="true">
+            <span class="envelope__stamp"><img src="personal/portrait.webp" alt="" width="660" height="660" draggable="false"></span>
+          </div>
+          <span class="envelope__edge envelope__edge--left" aria-hidden="true"></span>
+          <span class="envelope__edge envelope__edge--right" aria-hidden="true"></span>
+          <span class="envelope__edge envelope__edge--top" aria-hidden="true"></span>
+          <span class="envelope__edge envelope__edge--bottom" aria-hidden="true"></span>
+          <div class="envelope__front">
+            <div class="envelope__body" aria-hidden="true"></div>
+            <button class="postcard-cover__card" type="button" aria-label="Pull out the postcard" aria-describedby="postcard-instructions" disabled>
+              <img src="film/stills/coast.webp" alt="" width="1586" height="992" draggable="false">
+            </button>
+            <div class="envelope__pocket" aria-hidden="true"></div>
+            <canvas class="envelope__paper" aria-hidden="true"></canvas>
+            <div class="envelope__flap">
+              <div class="envelope__face envelope__face--outer">
+                <button class="envelope__seal" type="button" aria-label="Pull wax seal upward to open" title="Drag up to open"><span aria-hidden="true">✦</span></button>
+              </div>
+              <div class="envelope__face envelope__face--liner" aria-hidden="true">
+                <span class="envelope__seal envelope__seal--lining">✦</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="postcard-cover__actions">
+        <p id="postcard-instructions" hidden>Drag the postcard up and out.</p>
+        <button class="postcard-cover__open pill pill--primary" type="button">Open postcard</button>
+      </div>
+    </section>
+    <div class="picture" data-persistent-timeline data-return-to-cover data-stills="film/stills/" data-greeting-image="personal/waterfront-christmas.webp"
+      data-greeting-focus="84" data-greeting-copy="Warm wishes from Lanzarote." hidden>
+      <div class="picture__art" aria-hidden="true">
+        <img class="still" src="film/stills/coast.webp" alt="" width="1586" height="992"
+          data-image="coast" style="--focus: 77%" fetchpriority="high">
+      </div>
+      <canvas class="picture__fireworks" aria-hidden="true"></canvas>
+      <audio src="film/starry-score.m4a" preload="metadata"></audio>
+      <img class="picture__logo portrait" src="personal/portrait.webp" alt="" width="660" height="660">
+      <section class="chapter" data-style="title" aria-label="Christmas postcard">
+        <div class="chapter__copy" aria-live="polite" aria-atomic="true">
+          <h2 data-heading><em>Christmas in</em> Lanzarote</h2>
+          <div class="intro-rule" aria-hidden="true"></div>
+          <p data-copy>A Christmas journey from the island’s lantern-lit lanes to midnight on the Atlantic.</p>
+        </div>
+        <div class="chimes" data-chimes hidden>
+          <div class="clock">
+            <div class="midnight-clock" aria-hidden="true">
+              <div class="clock__marks"></div>
+              <span class="clock__twelve">12</span>
+              <span class="clock__hand clock__hand--hour"></span>
+              <span class="clock__hand clock__hand--minute"></span>
+              <span class="clock__hand clock__hand--second"></span>
+              <span class="clock__pin"></span>
+            </div>
+            <time class="clock__readout" data-midnight-time datetime="23:59:57">23:59:57</time>
+          </div>
+          <div class="grapes">
+            <div class="grapes__tray" aria-hidden="true"></div>
+            <p class="grapes__count" data-count role="status">0 of 12 chimes</p>
+          </div>
+        </div>
+      </section>
+      <div class="player" aria-label="Postcard playback" hidden>
+        <div class="position">
+          <time data-elapsed aria-label="Elapsed time">0:00</time>
+          <div class="position__scrubber">
+            <input type="range" min="0" max="123" step="0.125" value="0" aria-label="Postcard position">
+          </div>
+          <time data-duration aria-label="Postcard duration">2:03</time>
+        </div>
+        <div class="player__buttons">
+          <button class="pill pill--primary" type="button" data-play>Start with music</button>
+          <button class="pill" type="button" data-skip>Skip</button>
+        </div>
+      </div>
+      <section class="outro" aria-label="Christmas postcard finale" hidden>
+        <canvas class="outro__nightscape" aria-hidden="true"></canvas>
+        <div class="outro__mark" tabindex="-1">
+          <div class="outro__halo" aria-hidden="true"></div>
+          <img class="portrait" src="personal/portrait.webp" alt="Nahuel in a fur hat" width="660" height="660">
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
